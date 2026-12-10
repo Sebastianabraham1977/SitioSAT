@@ -2089,6 +2089,138 @@
       "imageTitle": "Elton John en 1971",
       "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "imageSource": "https://commons.wikimedia.org/wiki/File:Popzanger_Elton_John_in_Nederland_Elton_John_,_kop,_Bestanddeelnr_924-2768.jpg"
+    },
+    {
+      "title": "CORAZÓN PARTÍO",
+      "artist": "Alejandro Sanz",
+      "lyrics": null,
+      "externalUrl": "https://www.cifraclub.com/alejandro-sanz/corazon-partio/letra/",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alejandro_Sanz_2007.jpg?width=600",
+      "imageCredit": "Jorge Mejia Peralta",
+      "imageTitle": "Alejandro Sanz en 2007",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alejandro_Sanz_2007.jpg"
+    },
+    {
+      "title": "FUEGO DE NOCHE, NIEVE DE DÍA",
+      "artist": "Ricky Martin",
+      "lyrics": null,
+      "externalUrl": "https://www.cifraclub.com/ricky-martin/fuego-de-noche-nieve-de-dia/letra/",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ricky_Martin_Vi%C3%B1a_1996.jpg?width=600",
+      "imageCredit": "Eric Alvarez",
+      "imageTitle": "Ricky Martin en Viña del Mar, 1996",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ricky_Martin_Vi%C3%B1a_1996.jpg"
+    },
+    {
+      "title": "VIVIR MI VIDA",
+      "artist": "Marc Anthony",
+      "lyrics": null,
+      "externalUrl": "https://www.cifraclub.com/marc-anthony/vivir-mi-vida/letra/",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Marc_Anthony_Juntos1.jpg?width=600",
+      "imageCredit": "Miguel Angel Rodriguez",
+      "imageTitle": "Marc Anthony durante un concierto",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Marc_Anthony_Juntos1.jpg"
+    },
+    {
+      "title": "CANCIÓN PARA MI MUERTE",
+      "artist": "Sui Generis",
+      "lyrics": null,
+      "externalUrl": "https://www.cifraclub.com/sui-generis/cancion-para-mi-muerte/simplificada.html",
+      "image": "./assets/covers/sui-generis.jpg",
+      "imageCredit": "Ada Moreno",
+      "imageTitle": "Charly García y Nito Mestre, Sui Generis, 1975",
+      "imageLicenseUrl": null,
+      "imageSource": "https://commons.wikimedia.org/wiki/File%3ACharly_Garcia_y_Nito_Mestre_1975_Sui_Generis.jpg"
+    },
+    {
+      "title": "QUERIDA",
+      "artist": "Juan Gabriel",
+      "lyrics": null,
+      "externalUrl": "https://www.cifraclub.com/juan-gabriel/querida/letra/",
+      "image": "./assets/covers/juan-gabriel-1985.jpg",
+      "imageCredit": "Press photo, BMG International",
+      "imageTitle": "Juan Gabriel en 1985",
+      "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:Juan_Gabriel_in_1985.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Juan_Gabriel_in_1985.jpg"
+    },
+    {
+      "title": "FOTOGRAFÍA",
+      "artist": "Juanes",
+      "lyrics": null,
+      "externalUrl": "https://www.cifraclub.com/juanes/fotografia/letra/",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Juanes.JPG?width=600",
+      "imageCredit": "Aliman5040",
+      "imageTitle": "Juanes",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Juanes.JPG"
+    },
+    {
+      "title": "COLOR ESPERANZA",
+      "artist": "Diego Torres",
+      "lyrics": null,
+      "externalUrl": "https://www.cifraclub.com/diego-torres-musicas/color-esperanza/letra/",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego_Torres_2021.jpg?width=600",
+      "imageCredit": "Tony Dandrades",
+      "imageTitle": "Diego Torres en 2021",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Diego_Torres_2021.jpg"
+    },
+    {
+      "title": "POR AMARTE ASÍ",
+      "artist": "Cristian Castro",
+      "lyrics": null,
+      "externalUrl": "https://www.cifraclub.com/castro-cristian/por-amarte-asi/letra/",
+      "image": "./assets/covers/cristian-castro-un-segundo.jpg?v=1993-album-face-20261113",
+      "imageCredit": "Portada de Un segundo en el tiempo (1993)",
+      "imageTitle": "Cristian Castro en la portada de Un segundo en el tiempo (1993)",
+      "imageLicenseUrl": "https://open.spotify.com/album/2cdfwA47UN9VUx0Vnc6YNw",
+      "imageSource": "https://open.spotify.com/album/2cdfwA47UN9VUx0Vnc6YNw"
+    },
+    {
+      "title": "AZUL",
+      "artist": "Cristian Castro",
+      "lyrics": null,
+      "externalUrl": "https://www.cifraclub.com/castro-cristian/azul/",
+      "image": "./assets/covers/cristian-castro-un-segundo.jpg?v=1993-album-face-20261113",
+      "imageCredit": "Portada de Un segundo en el tiempo (1993)",
+      "imageTitle": "Cristian Castro en la portada de Un segundo en el tiempo (1993)",
+      "imageLicenseUrl": "https://open.spotify.com/album/2cdfwA47UN9VUx0Vnc6YNw",
+      "imageSource": "https://open.spotify.com/album/2cdfwA47UN9VUx0Vnc6YNw"
+    },
+    {
+      "title": "NO ME ARREPIENTO DE ESTE AMOR",
+      "artist": "Gilda",
+      "lyrics": null,
+      "externalUrl": "https://www.cifraclub.com/gilda/no-me-arrepiento-de-este-amor/letra/",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gilda_%28Argentine_singer%29_%28sq_cropped%29.jpg?width=500",
+      "imageCredit": "Patobustamante",
+      "imageTitle": "Gilda, cantante argentina",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Gilda_(Argentine_singer)_(sq_cropped).jpg"
+    },
+    {
+      "title": "COMO LA FLOR",
+      "artist": "Selena",
+      "lyrics": null,
+      "externalUrl": "https://www.cifraclub.com/selena/como-la-flor/letra/",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Selena_Quintanilla_1987.jpg?width=500",
+      "imageCredit": "Archivo de prensa, autoría desconocida",
+      "imageTitle": "Selena Quintanilla en 1987",
+      "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:Selena_Quintanilla_1987.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Selena_Quintanilla_1987.jpg"
+    },
+    {
+      "title": "AMOR PROHIBIDO",
+      "artist": "Selena",
+      "lyrics": null,
+      "externalUrl": "https://www.cifraclub.com/selena/amor-prohibido/letra/",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Selena_Quintanilla_1987.jpg?width=500",
+      "imageCredit": "Archivo de prensa, autoría desconocida",
+      "imageTitle": "Selena Quintanilla en 1987",
+      "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:Selena_Quintanilla_1987.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Selena_Quintanilla_1987.jpg"
     }
   ]
 }
